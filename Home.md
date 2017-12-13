@@ -6,7 +6,7 @@ _Bachelor Management System_
 
 ## Model
 __Hibernate Validator__ included to validate the form data<br>
-__Lombok__ included to reduce source amount
+__Lombok__ included to reduce source amount<br>
 The classes below is used to pass objects from the controller to the view
 * Course
 * CreditsBySemester
